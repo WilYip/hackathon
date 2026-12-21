@@ -35,6 +35,10 @@ zenith down                # 测完关掉
 所有者或管理员权限、在 https://app.zenith.hosting/publish 连接 GitHub、同意开发者协议，并准备至少一张截图。
 代码以 MIT 许可证发布（根目录 `LICENSE`，`zenith-compose.yml` 里的 `license` 也是 MIT）；第三方音频和图片保留各自的许可，见 `THIRD_PARTY_NOTICES.md` 和"音频来源与授权"。
 
+## 部署到 Weeny Cloud
+
+通过 [Weeny Cloud 一键部署 Usland](https://weeny.cloud/deploy/usland)，即可使用私有 HTTPS 地址打开应用。数据库和照片保存在虚拟机的持久化目录中。创建岛屿后，将应用访问权限和邀请码分享给伴侣。详细配置请参阅 [Docker 部署指南](https://weeny.cloud/recipes/usland)。
+
 ## 声音
 
 - 全站声音由 `static/js/sound.js` 统一管理（背景音乐、环境声、音效），**默认关闭**；在首页左上角或小信箱里打开。
